@@ -1,0 +1,2 @@
+# Whop
+Whop clipping ai
